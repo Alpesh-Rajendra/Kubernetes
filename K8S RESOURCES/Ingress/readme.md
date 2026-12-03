@@ -3,7 +3,7 @@
 
 ### Nginx Ingress access link 
 
-'''bash
+'''
 https://v1-33.docs.kubernetes.io/docs/tasks/access-application-cluster/ingress-minikube/
 '''
 
